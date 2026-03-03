@@ -1,0 +1,39 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.banner {
+  height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("https://img.okezone.com/content/2021/03/22/298/2382068/intip-pizza-termahal-terbuat-dari-emas-24-karat-K6LNZD3iZT.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.btn-red {
+  background-color: #8b0000;
+  color: rgb(252, 247, 247);
+}
+
+.btn-red:hover {
+  background-color: #5c0000;
+  color: rgb(253, 5, 5);
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.square {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+}
+
+.square-img {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    position: relative;
+}

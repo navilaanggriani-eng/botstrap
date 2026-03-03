@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id">
+    
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY PIZZA</title>
+  <link rel="stylesheet" href="bootstrap-5.0.0-dist/css/bootstrap.min.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">MY PIZZA 🍕</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Promo</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Banner -->
+<section id="home" class="banner d-flex align-items-center">
+  <div class="container text-center text-white">
+    <h1 class="display-4 fw-bold">WELCOME TO MY PIZZA</h1>
+    <p class="lead">rasa gurih dan lembut di setiap gigitan</p>
+
+    <div class="input-group w-50 mx-auto mt-4">
+      <select class="form-select">
+        <option selected>Pilih Varian</option>
+        <option>Donat</option>
+        <option>Pastry</option>
+        <option>Kue Tart</option>
+        <option>Kue Kering</option>
+      </select>
+      <button class="btn btn-red">Cari</button>
+    </div>
+  </div>
+</section>
+<!-- SECTION KATEGORI & CATALOG PRODUK -->
+<div class="container-fluid py-5">
+  <div class="row">
+    <!-- KATEGORI MENU -->
+    <div class="col-md-4 col-lg-3 mb-5">
+      <div class="list-group">
+        <a href="#" class="list-group-item list-group-item-action active" aria-current="true">
+          Semua Kategori
+        </a>
+        <a href="#" class="list-group-item list-group-item-action">Makanan</a>
+        <a href="#" class="list-group-item list-group-item-action">Minuman</a>
+        <a href="#" class="list-group-item list-group-item-action">Camilan</a>
+        <a href="#" class="list-group-item list-group-item-action disabled" aria-disabled="true">Coming Soon</a>
+      </div>
+    </div>
+
+    <!-- SECTION PRODUCT CATALOG -->
+    <div id="menu" class="col-md-8 col-lg-9">
+      <div class="row">
+        <!-- PRODUK 1 -->
+        <div class="col-sm-6 col-lg-4 mb-3">
+          <div class="card h-100">
+            <!-- LIGHTBOX -->
+            <a href="#lightbox1" data-bs-toggle="lightbox">
+              <img src="c:\Libraries\Downloads\download (1).jpg" class="card-img-top" alt="Produk 1">
+            </a>
+            <div class="card-body">
+              <h5 class="card-title">PAKET HEMAT PIZZA SULTAN</h5>
+              <p class="card-text text-warning fw-bold mb-3">Rp 25.000</p>
+              <p class="card-text">Deskripsi singkat mengenai Produk 1 yang dijual.</p>
+              
+              <!-- DROPDOWN -->
+              <div class="dropdown text-center w-100">
+                <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Pilih Opsi
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="detail.html">Lihat Detail</a></li>
+                  <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUK 2 -->
+        <div class="col-sm-6 col-lg-4 mb-3">
+          <div class="card h-100">
+            <a href="#lightbox2" data-bs-toggle="lightbox">
+              <img src="c:\Libraries\Downloads\download (2).jpg" class="card-img-top" alt="Produk 2">
+            </a>
+            <div class="card-body">
+              <h5 class="card-title">PAKET HEMAT PIZZA SULTAN</h5>
+              <p class="card-text text-warning fw-bold mb-3">Rp 15.000</p>
+              <p class="card-text">Deskripsi singkat mengenai Produk 2 yang dijual.</p>
+              <div class="dropdown text-center w-100">
+                <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Pilih Opsi
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="detail.html">Lihat Detail</a></li>
+                  <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUK 3 -->
+        <div class="col-sm-6 col-lg-4 mb-3">
+          <div class="card h-100">
+            <a href="#lightbox3" data-bs-toggle="lightbox">
+              <img src="c:\Libraries\Downloads\images (2).jpg" class="card-img-top" alt="Produk 3">
+            </a>
+            <div class="card-body">
+              <h5 class="card-title">PAKET PIZZA SULTAN CHEES</h5>
+              <p class="card-text text-warning fw-bold mb-3">Rp 30.000</p>
+              <p class="card-text">Deskripsi singkat mengenai Produk 3 yang dijual.</p>
+              <div class="dropdown text-center w-100">
+                <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Pilih Opsi
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="detail.html">Lihat Detail</a></li>
+                  <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUK 4 -->
+        <div class="col-sm-6 col-lg-4 mb-3">
+          <div class="card h-100">
+            <a href="#lightbox4" data-bs-toggle="lightbox">
+              <img src="gambar-produk4.jpg" class="card-img-top" alt="Produk 4">
+            </a>
+            <div class="card-body">
+              <h5 class="card-title">pizza dagig sapi</h5>
+              <p class="card-text text-warning fw-bold mb-3">Rp 20.000</p>
+              <p class="card-text">rasa cita berdaging di setiap gigitan.</p>
+              <div class="dropdown text-center w-100">
+                <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Pilih Opsi
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="detail.html">Lihat Detail</a></li>
+                  <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUK 5 -->
+        <div class="col-sm-6 col-lg-4 mb-3">
+          <div class="card h-100">
+            <a href="#lightbox5" data-bs-toggle="lightbox">
+              <img src="gambar-produk5.jpg" class="card-img-top" alt="Produk 5">
+            </a>
+            <div class="card-body">
+              <h5 class="card-title">pizza mozarella</h5>
+              <p class="card-text text-warning fw-bold mb-3">Rp 22.000</p>
+              <p class="card-text">pizza degan rasa maanis dan gurih .</p>
+              <div class="dropdown text-center w-100">
+                <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Pilih Opsi
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="detail.html">Lihat Detail</a></li>
+                  <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUK 6 -->
+        <div class="col-sm-6 col-lg-4 mb-3">
+          <div class="card h-100">
+            <a href="#lightbox6" data-bs-toggle="lightbox">
+              <img src="gambar-produk6.jpg" class="card-img-top" alt="Produk 6">
+            </a>
+            <div class="card-body">
+              <h5 class="card-title">pizza daging cumi</h5>
+              <p class="card-text text-warning fw-bold mb-3">Rp 18.000</p>
+              <p class="card-text">roti yang lembut dn gurih di padukan sma keyal nya daging cumi.</p>
+              <div class="dropdown text-center w-100">
+                <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Pilih Opsi
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="detail.html">Lihat Detail</a></li>
+                  <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUK 7 -->
+        <div class="col-sm-6 col-lg-4 mb-3">
+          <div class="card h-100">
+            <a href="#lightbox7" data-bs-toggle="lightbox">
+              <img src="gambar-produk7.jpg" class="card-img-top" alt="Produk 7">
+            </a>
+            <div class="card-body">
+              <h5 class="card-title">pizza saus mentai</h5>
+              <p class="card-text text-warning fw-bold mb-3">Rp 28.000</p>
+              <p class="card-text">pizaa yang enak di padukan sama saus mentai .</p>
+              <div class="dropdown text-center w-100">
+                <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Pilih Opsi
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="detail.html">Lihat Detail</a></li>
+                  <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUK 8 -->
+        <div class="col-sm-6 col-lg-4 mb-3">
+          <div class="card h-100">
+            <a href="#lightbox8" data-bs-toggle="lightbox">
+              <img src="gambar-produk8.jpg" class="card-img-top" alt="Produk 8">
+            </a>
+            <div class="card-body">
+              <h5 class="card-title">pizza mix</h5>
+              <p class="card-text text-warning fw-bold mb-3">Rp 16.000</p>
+              <p class="card-text">dengan roti yang lembut dan guri di padukan topig mix.</p>
+              <div class="dropdown text-center w-100">
+                <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Pilih Opsi
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="detail.html">Lihat Detail</a></li>
+                  <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUK 9 -->
+        <div class="col-sm-6 col-lg-4 mb-3">
+          <div class="card h-100">
+            <a href="#lightbox9" data-bs-toggle="lightbox">
+              <img src="gambar-produk9.jpg" class="card-img-top" alt="Produk 9">
+            </a>
+            <div class="card-body">
+              <h5 class="card-title">pizza saus pedas gurih</h5>
+              <p class="card-text text-warning fw-bold mb-3">Rp 24.000</p>
+              <p class="card-text">paduan saus yang gurih dan pedas.</p>
+              <div class="dropdown text-center w-100">
+                <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Pilih Opsi
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="detail.html">Lihat Detail</a></li>
+                  <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PAGINATION -->
+      <nav aria-label="Page navigation example">
+        <ul class="pagination justify-content-center">
+          <li class="page-item disabled">
+            <a class="page-link">Previous</a>
+          </li>
+          <li class="page-item active"><a class="page-link" href="#">1</a></li>
+          <li class="page-item"><a class="page-link" href="#">2</a></li>
+          <li class="page-item"><a class="page-link" href="#">3</a></li>
+          <li class="page-item">
+            <a class="page-link" href="#">Next</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<!-- LIGHTBOX MODAL (CONTOH UNTUK PRODUK 1) -->
+<div class="modal fade" id="lightbox1" tabindex="-1" aria-labelledby="lightboxLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-body p-0">
+        <img src="gambar-produk1.jpg" class="img-fluid" alt="Produk 1">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SCRIPT UNTUK LIGHTBOX (JIKA DIBUTUHKAN) -->
+<script>
+  var lightboxTrigger = document.querySelectorAll('[data-bs-toggle="lightbox"]');
+  lightboxTrigger.forEach(function (trigger) {
+    trigger.addEventListener('click', function (e) {
+      e.preventDefault();
+      var target = this.getAttribute('href');
+      var modal = new bootstrap.Modal(document.querySelector(target));
+      modal.show();
+    });
+  });
+</script>
+<!-- SECTION SUBSCRIBE -->
+<div class="container-fluid subscribe bg-warning py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <h2 class="text-center text-white mb-4">Tetap Terinformasi dengan Update Terbaru Kami!</h2>
+        <form class="d-flex gap-2 justify-content-center">
+          <input type="email" class="form-control w-50" placeholder="Masukkan alamat email Anda" aria-label="Email">
+          <button class="btn btn-dark" type="submit">Berlangganan</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-column">
+            <h4>my pizza</h4>
+            <p>pizaa dengan makanan lezat, nyaman, dan bersahabat untuk semua kalangan.</p>
+        </div>
+        <div class="footer-column">
+            <h4>Navigasi</h4>
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Profil</a></li>
+                <li><a href="#">Reservasi</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Kontak</h4>
+            <p>Jl. cinde No. 354, kota mojokerto</p>
+            <p>Telp: 0895-2890-9669</p>
+            <p>Email: resto@my pizza.com</p>
+        </div>
+    </footer>
+</body>
+</html>
+
+                
+
+    <!-- Bootstrap JS (opsional, jika membutuhkan fitur interaktif) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+  <p class="mb-0">© 2026 my pizza • Sweet With Love</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+</html>
